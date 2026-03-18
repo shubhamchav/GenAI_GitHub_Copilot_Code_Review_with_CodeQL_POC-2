@@ -57,4 +57,3 @@ resource "aws_iam_policy" "weak_policy" {
 }
 EOF
 }
-}
